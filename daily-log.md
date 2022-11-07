@@ -1,0 +1,2 @@
+07/11/22
+Subdivide the grid in district with fixed square size. If dimension of the grid doesn't match with subdivision in squares district extend the district near the border to cover the remaining space (is better to have some bigger district rather than smaller ones).
